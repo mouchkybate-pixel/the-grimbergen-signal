@@ -132,13 +132,10 @@ function launchC64(button) {
     port2: true
   };
 
-  vc64web_player.samesite_file = {
-    url: new URL(
-      "Le_Mystere_Crop_Circle_YES_NO_BRABANCONNE_LONGUE.prg",
-      window.location.href
-    ).href,
-    name: "The_Grimbergen_Signal.prg"
-  };
+  config.url = new URL(
+    "Le_Mystere_Crop_Circle_YES_NO_BRABANCONNE_LONGUE.prg",
+    window.location.href
+  ).href;
 
   vc64web_player.load(
     button,
