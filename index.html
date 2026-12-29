@@ -132,7 +132,13 @@ function launchC64(button) {
     port2: true
   };
 
-  config.url = "https://raw.githubusercontent.com/mouchkybate-pixel/the-grimbergen-signal/main/Le_Mystere_Crop_Circle_YES_NO_BRABANCONNE_LONGUE.prg";
+  vc64web_player.samesite_file = {
+    basic_rom_url: "https://raw.githubusercontent.com/Pascual-Candel-Palazon/Pascuals-BASIC/main/bin/basic_c64.bin",
+    kernal_rom_url: "https://raw.githubusercontent.com/Pascual-Candel-Palazon/Pascuals-BASIC/main/bin/kernal_c64.bin",
+    charset_rom_url: "https://raw.githubusercontent.com/Pascual-Candel-Palazon/Pascuals-BASIC/main/bin/chargen.bin",
+    url: "https://mouchkybate-pixel.github.io/the-grimbergen-signal/Le_Mystere_Crop_Circle_YES_NO_BRABANCONNE_LONGUE.prg",
+    name: "Le_Mystere_Crop_Circle_YES_NO_BRABANCONNE_LONGUE.prg"
+  };
 
   vc64web_player.load(
     button,
