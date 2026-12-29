@@ -86,6 +86,29 @@ footer {
   color: #91aabd;
   font-size: .9rem;
 }
+
+/* Mobile: give the C64 screen the full available phone width. */
+@media (max-width: 600px) {
+  body {
+    padding: 10px 0;
+  }
+  main {
+    width: 100%;
+    padding: 24px 14px;
+    border-radius: 12px;
+  }
+  #player-area {
+    width: calc(100% + 28px);
+    margin: 24px -14px;
+  }
+  #player_container,
+  #vc64web {
+    max-width: 100%;
+  }
+  #vc64web {
+    display: block;
+  }
+}
 </style>
 </head>
 <body>
